@@ -386,37 +386,6 @@ My long-term vision is to work at the intersection of **Software Engineering, He
 
 ---
 
-## 📊 GitHub
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Andrade-11&count_private=true&show_icons=true&theme=tokyonight" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andrade-11&theme=tokyonight&layout=compact" />
-
-<br />
-
-<img alt="Metrics" src="https://github.com/Andrade-11/Andrade-11/blob/main/github-metrics.svg" />
-
-</div>
-
----
-
-## 📫 Contact
-
-If you'd like to talk about software engineering, healthcare technology, artificial intelligence, research or collaboration:
-
-**Portfolio:**  
-https://andrade-11.github.io/portifolio/
-
-**GitHub:**  
-https://github.com/Andrade-11
-
-**Email:**  
-andrade.prog.11@gmail.com
-
----
-
 <div align="center">
 
 ### Build. Refactor. Learn. Innovate.
